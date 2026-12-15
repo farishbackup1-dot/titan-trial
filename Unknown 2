@@ -1,0 +1,25 @@
+TITAN PWA — VERSION 0.1 (FRONT-END PREVIEW)
+
+What is included:
+- Mobile-first XAUUSD dashboard
+- H1 / SMC / SNR / RR 1:1.5 interface
+- PWA manifest and service worker
+- iPhone Home Screen metadata
+
+Important:
+- This is a front-end preview only.
+- It does NOT connect to a market data provider.
+- It does NOT generate real BUY/SELL signals.
+- Push notifications are NOT active yet.
+- A secure HTTPS hosting URL is required for iPhone PWA installation.
+- Real 24/7 analysis requires a cloud backend, a market-data provider, signal logic, and a push-notification service.
+- No broker credentials should be shared.
+
+To preview:
+1. Upload the contents of this folder to an HTTPS static host.
+2. Open the HTTPS URL in Safari on iPhone.
+3. Tap Share > Add to Home Screen.
+4. Open TITAN from the Home Screen.
+
+Next development stage:
+Choose and verify a market data provider for XAUUSD, implement the H1 analysis engine, then configure Web Push (including iOS permission flow) on the hosted PWA.
